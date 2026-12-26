@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Private tablet exports must stay outside the checkout.
+*.ab
+*.apk
+*.partial
+*.part
+/Metadata/
+/Shared/
+/Apps/
+/SHA256SUMS.txt
+/Reading files.html
+*.ab.sha256
+/Files worth checking.html
