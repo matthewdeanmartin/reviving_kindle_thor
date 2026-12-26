@@ -113,3 +113,7 @@ Large apps can take several minutes. After a failed request, wait for Android to
 ```bash
 PYTHONUTF8=1 uv run --no-project python -X utf8 -m unittest -v
 ```
+
+## If Fire OS stops working
+
+See [A fallback OS for Thor](fallback-os.md) for replacement candidates, the limits of dual boot, and recovery checks before a wipe.
